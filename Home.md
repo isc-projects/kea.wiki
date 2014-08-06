@@ -1,1 +1,1 @@
-Welcome to the kea wiki!
+The Kea Wiki is at [Kea wiki at ISC.org](http://kea.isc.org/wiki)
