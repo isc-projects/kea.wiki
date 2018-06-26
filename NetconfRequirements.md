@@ -5,6 +5,8 @@ For the actual design, see [the design page](NetconfDesign).
 
 **This is work in progress.**
 
+## YANG Requirements
+
 - M1. A YANG model for DHCPv4 MUST be defined and made available.
 - M2. The DHCPv4 model MUST cover IPv4 shared networks, IPv4 subnets, IPv4 pools.
 - M3. The DHCPv4 model MUST cover IPv4 host reservations within IPv4 subnets.
@@ -37,3 +39,11 @@ For the actual design, see [the design page](NetconfDesign).
 - B8. It MUST be possible to specify parameters not handled by NETCONF using local configuration file.
 - B9. It MUST be possible to specify backend parameters for leases, hosts.
 - B10. It MAY be possible to specify backend parameters for configuration backend.
+
+## Compilation requirements
+
+- C1. The NETCONF support MUST not require extra dependencies. (In other words, Kea must still compile in the environments it did in 1.4 days, although NETCONF will likely be disabled in such environments)
+
+## Other requirements
+
+- O1. Kea Control Agent MAY support NETCONF interface. The problem with implementing it is there are no models defined for CA or CA-like functionalities, so we would have to define the model first and then also implement it. Given the time constraints we have it seems unlikely to happen in 1.5 timeframe.
