@@ -23,8 +23,13 @@ git remote add github git@github.com:isc-projects/kea.git
 git fetch github
 ```
 
-# Working on an issue
+## Working on an issue
 * pick up a ticket in trac that you want to copy. Mark it somehow in that that it's being handeld in github.
 * create issue on github: https://github.com/isc-projects/kea/issues, click new issue. Make sure it's assigned to Kea1.5 milestone. Assign labels as necessary. Add new label if needed.
 * Assign the issue to yourself.
 * View issues currently assigned to you. Go to issues (https://github.com/isc-projects/kea/issues, click on author and click on your login).
+* Create a branch with a name that is related to the issue. Commit your changes to that branch, push it to github.
+* Once you're done, go to https://github.com/isc-projects/kea/pulls, click New pull request, select your branch, review your changes, click Create Pull Request.
+* Unassign yourself from the issue. Add review label.
+
+## Reviewing an issue
