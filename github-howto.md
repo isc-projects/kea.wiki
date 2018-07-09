@@ -35,7 +35,7 @@ git fetch github
 ## Reviewing an issue
 * as a reviewer: go to pull requests (https://github.com/isc-projects/kea/pulls). You may want to use filter, e.g. to find PRs from kea1.5 milestone. Pick one, assign it to yourself. Click on Files changed (e.g. https://github.com/isc-projects/kea/pull/88/files), then click on any changes you want to comment on. With the first comment added, there will be a Start a review button. Once all your comments are in, click on the right side Review Changes. Once you're done, assign the PR back to the developer.
 * as a developer: look for issues assigned to you. github will send you mail when your PR is being updated. If you don't like that, click on Notifications->Unsubscribe on the right panel. Once you receive comments, please update the code as needed, push them to the branch. Those should appear immediately as soon as you push your updated branch to github.
-* Once every comment is resolved and the changes are ready for merge, you have two choices:
-  - merge your changes to master, push them to our internal master. That will be pushed to github and the PR will be closed.
-  - if there are no conflicts, go to the PR page and click merge. github will merge it to master and will close the PR. You need to push those changes manually to our internal repo, otherwise it will get out of sync.
+* Once every comment is resolved and the changes are ready for merge, you should have two choices:
+  - rebase your branch and merge your changes to master, push them to our internal master. That will be pushed to github and the PR will be closed.
+  - if there are no conflicts, go to the PR page and click rebase and merge. github will do its magic and rebase/merge your changes to master and will close the PR. You need to push those changes manually to our internal repo, otherwise it will get out of sync.
 * Write down your thoughts. If needed, please update this page. It's an experiment. Let's try to make it a successful one.
