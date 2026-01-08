@@ -1,3 +1,1 @@
-[Kea wiki at ISC.org](http://kea.isc.org/wiki)
-
-For meaning of the labels and milestones, see http://kea.isc.org/wiki/Github
+Kea wiki is hosted on ISC gitlab. See [https://gitlab.isc.org/isc-projects/kea/-/wikis/home].
